@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="https://pyscript.net/latest/pyscript.css" />
+    <script type="module" src="https://pyscript.net/releases/2024.3.1/core.js"></script>
+    <title>Angeles_ICT10_Q3Seatwork2_Marcelo_Charina</title>
+    <style>
+
+     
+    </style>
+</head>
+
+<style>
+
+body{
+    font-family: Arial, sans-serif;
+    background: linear-gradient(120deg,#ff0000,#ff7f00,#ffff00,#00ff00,#0000ff,#4b0082,#8f00ff);
+    background-size: 400% 400%;
+    animation: rainbowMove 12s infinite linear;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    height:100vh;
+}
+
+/* skibidi toilet happy rainbows :)))) */
+@keyframes rainbowMove{
+    0%{background-position:0% 50%;}
+    50%{background-position:100% 50%;}
+    100%{background-position:0% 50%;}
+}
+
+section, form{
+    background:white;
+    padding:25px;
+    border-radius:15px;
+    box-shadow:0 10px 25px rgba(0,0,0,0.2);
+    width:320px;
+}
+
+h2{
+    text-align:center;
+    margin-bottom:15px;
+}
+
+
+.toilet{
+    display:block;
+    margin:10px 0;
+    font-size:15px;
+}
+
+label{
+    display:block;
+    margin:10px 0;
+    font-size:15px;
+}
+
+
+
+select{
+    width:100%;
+    padding:8px;
+    margin-top:5px;
+    border-radius:8px;
+    border:1px solid #ccc;
+}
+
+
+button{
+    margin-top:15px;
+    width:100%;
+    padding:10px;
+    border:none;
+    border-radius:10px;
+    background: linear-gradient(90deg, red, orange, yellow, green, blue, indigo, violet);
+    color:white;
+    font-weight:bold;
+    cursor:pointer;
+    transition: transform 0.2s;
+}
+
+button:hover{
+    transform:scale(1.05);
+}
+
+#result{
+    margin-top:10px;
+    font-weight:bold;
+    text-align:center;
+}
+.container{
+    display:flex;
+    flex-direction:column;
+    gap:20px;
+    align-items:center;
+}
+
+</style>
+<body>
+    <div class="container">
+
+<section>
+    <h2>Requirements</h2>
+    <label>
+        <input type="checkbox" name="registered" id="registered"> Registered Online
+    </label>
+    <label>
+        <input type="checkbox" name="medical" id="medical"> Medical Clearance
+    </label>
+</section>
+
+<form>
+    <label>
+        Grade level & section:
+        <select name="gradeSection" id="gradeSection">
+        <option value="Yellow">Grade 7 - Ruby</option>
+        <option value="Green">Grade 7 - Emerald</option>
+        <option value="Blue">Grade 8 - Ruby</option>
+        <option value="Red">Grade 8 - Emerald</option>
+        <option value="Blue">Grade 9 - Ruby</option>
+        <option value="Red">Grade 9 - Emerald</option>
+        <option value="Yellow">Grade 10 - Ruby</option>
+        <option value="Green">Grade 10 - Emerald</option>
+        </select>
+    </label>
+        <button type="button" py-click="function">Check</button>
+        <div id="result"></div>
+    </form>
+     </div>
+    <script type="py" src="main.py"></script>
+</body>
+</html>
